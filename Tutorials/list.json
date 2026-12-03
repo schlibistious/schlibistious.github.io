@@ -10,5 +10,11 @@
         "directory": "howToCleanASponge/",
         "alt": "sponge",
         "thumbnail": "vinegar.JPG"
+    },
+    {
+        "name": "Common Slang Words of 2026",
+        "directory": "commonSlangWords/",
+        "alt": "sigma",
+        "thumbnail": "Thumbnail.jpg"
     }
 ]
